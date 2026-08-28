@@ -61,8 +61,8 @@ export default function Header() {
         <Image
           src="/logo.png"
           alt="Renew-It!"
-          width={2182}
-          height={721}
+          width={545}
+          height={180}
           priority
           className={styles.logoImg}
         />

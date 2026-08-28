@@ -8,7 +8,7 @@ export default function Hero() {
       <div className={styles.heroFrame}>
         <div className={styles.heroMedia}>
           <Image
-            src="/hero.png"
+            src="/hero.jpg"
             alt="Renew-It Dubai office — UAE trade license, visa and Emirates ID renewals"
             fill
             priority
@@ -56,7 +56,7 @@ export default function Hero() {
             <div className={`${styles.infoCard} hero-enter hero-enter-delay-3`}>
               <div className={styles.cardImg}>
                 <Image
-                  src="/hero.png"
+                  src="/hero.jpg"
                   alt=""
                   fill
                   sizes="72px"

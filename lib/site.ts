@@ -108,7 +108,7 @@ export const SITE = {
     "UAE expiry reminders",
     "transparent government fees Dubai",
   ],
-  socialImage: "/hero.png",
+  socialImage: "/hero.jpg",
   socialImageAlt:
     "Renew-It — Dubai-based Corporate Service Provider for UAE trade license, visa and Emirates ID renewals",
   logo: "/logo.png",

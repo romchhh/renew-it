@@ -26,8 +26,8 @@ export default function Footer() {
             <Image
               src="/logo.png"
               alt="Renew-It"
-              width={2182}
-              height={721}
+              width={545}
+              height={180}
               className={styles.logoImg}
             />
             </a>

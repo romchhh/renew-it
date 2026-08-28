@@ -19,7 +19,7 @@ function buildOpenGraphImage() {
     width: 1672,
     height: 941,
     alt: SITE.socialImageAlt,
-    type: "image/png",
+    type: "image/jpeg",
   };
 }
 

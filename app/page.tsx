@@ -48,7 +48,7 @@ export default function Home() {
         <Transparency />
         <HowItWorks />
         <TeamPhoto
-          src="/team/photo-break-team.png"
+          src="/team/photo-break-team.jpg"
           alt="Renew-It consultants reviewing documents against the Dubai skyline"
           width={1536}
           height={1024}
